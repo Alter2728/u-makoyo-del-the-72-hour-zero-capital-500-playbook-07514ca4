@@ -4,9 +4,12 @@ The offer is missed-call text-back for plumbers/HVAC firms found on
 Google Maps: the buyer loses a whole job whenever a call rings out,
 so a 30-second text reply is worth a $250 flat fee paid only when
 it works on their own number. That pay-on-completion term is what
-lets a solo developer with $0 start today: free tiers (Twilio
-trial, Make.com, Google Sheets, Gmail, Instagram) carry the demo
-and the outreach, and no money moves until delivery.
+lets a solo developer with $0 start today: the buyer risks
+nothing on an unknown seller, so the sale needs no prior trust
+or reputation, only a demo that works on their own number, and
+the seller's only stake is time. Free tiers (Twilio trial,
+Make.com, Google Sheets, Gmail, Instagram) carry the demo and
+the outreach, and no money moves until delivery.
 
 Hour shape, and why the order matters:
 
